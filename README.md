@@ -1,28 +1,11 @@
-<h1 align="center">Hola, soy Guada 👋</h1>
-
 <p align="center">
-  Desarrollador web · Automatización y herramientas para medios y redes sociales<br>
-  📍 Durango, México
+  <img src="./assets/hero.svg" alt="Guada - Desarrollador web" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/guadalink"><img src="https://img.shields.io/badge/Instagram-@guadalink-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/MaxtresDgo"><img src="https://img.shields.io/badge/Org-MaxtresDgo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://instagram.com/guadalink"><img src="https://img.shields.io/badge/Instagram-@guadalink-ff2e97?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://github.com/MaxtresDgo"><img src="https://img.shields.io/badge/Org-MaxtresDgo-22d3ee?style=for-the-badge&logo=github&logoColor=0b0f1a" /></a>
 </p>
-
----
-
-## 🧰 Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
 ## 🚀 En qué trabajo
 
@@ -31,11 +14,17 @@
 - 🤖 **Automatización y scraping** para flujos de contenido.
 - 🖥️ **Infraestructura self-hosted** para alojar y mantener múltiples sitios.
 
-## 📊 Mi actividad en GitHub
+## 📈 Actividad
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=6UADA&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6UADA&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=6UADA&bg_color=0b0f1a&color=22d3ee&line=ff2e97&point=ffffff&area=true&area_color=ff2e97&hide_border=true&title_color=22d3ee" width="100%" />
+</p>
+
+## 📌 Proyectos públicos
+
+<p align="center">
+  <a href="https://github.com/MaxtresDgo/rssfreebirf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MaxtresDgo&repo=rssfreebirf&title_color=22d3ee&text_color=c9d4e8&icon_color=ff2e97&bg_color=0b0f1a&border_color=1f3a4d" width="48%" /></a>
+  <a href="https://github.com/MaxtresDgo/barracuda"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MaxtresDgo&repo=barracuda&title_color=22d3ee&text_color=c9d4e8&icon_color=ff2e97&bg_color=0b0f1a&border_color=1f3a4d" width="48%" /></a>
 </p>
 
 <p align="center">
