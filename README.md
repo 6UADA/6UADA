@@ -14,12 +14,6 @@
 - 🤖 **Automatización y scraping** para flujos de contenido.
 - 🖥️ **Infraestructura self-hosted** para alojar y mantener múltiples sitios.
 
-## 📈 Actividad
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=6UADA&bg_color=0b0f1a&color=22d3ee&line=ff2e97&point=ffffff&area=true&area_color=ff2e97&hide_border=true&title_color=22d3ee" width="100%" />
-</p>
-
 ## 📌 Proyectos públicos
 
 <p align="center">
